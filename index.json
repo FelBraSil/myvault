@@ -9,7 +9,8 @@
     "id": "felbrasil-vault-audio-2",
     "name": "Dancing In The Fight",
     "type": "audio",
-    "url": "audio/Dancing%20In%20The%20Fight.ogg"
+    "url": "audio/Dancing%20In%20The%20Fight.ogg",
+    "mloop": "mloops/Dancing%20In%20The%20Fight.mloop"
   },
   {
     "id": "felbrasil-vault-audio-3",
