@@ -16,6 +16,14 @@
             "start": 0,
             "duration": 64
           }
+        ],
+        "fx": [
+          {
+            "type": "vibrato",
+            "mix": 1,
+            "rate": 0.4,
+            "depth": 0.15
+          }
         ]
       },
       {
@@ -41,6 +49,15 @@
             "pitch": 18,
             "start": 48,
             "duration": 12
+          }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.2,
+            "time": 6,
+            "feedback": 0.35,
+            "tone": 2500
           }
         ]
       }
@@ -78,6 +95,15 @@
             "pitch": -13,
             "start": 64,
             "duration": 32
+          }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.2,
+            "time": 6,
+            "feedback": 0.35,
+            "tone": 2500
           }
         ]
       },
@@ -125,6 +151,15 @@
             "start": 112,
             "duration": 8
           }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.2,
+            "time": 6,
+            "feedback": 0.35,
+            "tone": 2500
+          }
         ]
       },
       {
@@ -151,6 +186,14 @@
             "start": 108,
             "duration": 1
           }
+        ],
+        "fx": [
+          {
+            "type": "vibrato",
+            "mix": 1,
+            "rate": 0.4,
+            "depth": 0.15
+          }
         ]
       },
       {
@@ -166,6 +209,14 @@
             "pitch": 11,
             "start": 64,
             "duration": 64
+          }
+        ],
+        "fx": [
+          {
+            "type": "phaser",
+            "mix": 0.4,
+            "rate": 0.1,
+            "depth": 0.7
           }
         ]
       }
@@ -203,6 +254,14 @@
             "start": 0,
             "duration": 32
           }
+        ],
+        "fx": [
+          {
+            "type": "vibrato",
+            "mix": 1,
+            "rate": 0.4,
+            "depth": 0.15
+          }
         ]
       },
       {
@@ -213,6 +272,15 @@
             "pitch": 16,
             "start": 0,
             "duration": 16
+          }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.2,
+            "time": 6,
+            "feedback": 0.35,
+            "tone": 2500
           }
         ]
       }

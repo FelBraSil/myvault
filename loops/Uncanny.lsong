@@ -27,6 +27,14 @@
             "start": 0,
             "duration": 64
           }
+        ],
+        "fx": [
+          {
+            "type": "autopan",
+            "mix": 1,
+            "rate": 0.15,
+            "depth": 0.8
+          }
         ]
       }
     ],
@@ -184,5 +192,22 @@
     "reverb": {
       "mix": 0.9
     }
-  }
+  },
+  "fx": [
+    {
+      "type": "vibrato",
+      "mix": 1,
+      "rate": 0.5,
+      "depth": 0.2
+    },
+    {
+      "type": "filter",
+      "mix": 1,
+      "mode": "lowpass",
+      "cutoff": 5000,
+      "resonance": 0.7,
+      "sweep": 0,
+      "rate": 0.1
+    }
+  ]
 }
