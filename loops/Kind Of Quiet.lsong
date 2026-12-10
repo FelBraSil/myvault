@@ -31,6 +31,15 @@
             "start": 48,
             "duration": 16
           }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.18,
+            "time": 6,
+            "feedback": 0.35,
+            "tone": 2500
+          }
         ]
       },
       {
@@ -56,6 +65,14 @@
             "pitch": 30,
             "start": 6,
             "duration": 8
+          }
+        ],
+        "fx": [
+          {
+            "type": "chorus",
+            "mix": 0.4,
+            "rate": 0.4,
+            "depth": 0.5
           }
         ]
       }
@@ -107,6 +124,15 @@
             "pitch": 35,
             "start": 96,
             "duration": 4
+          }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.18,
+            "time": 6,
+            "feedback": 0.35,
+            "tone": 2500
           }
         ]
       },
@@ -194,6 +220,14 @@
             "start": 30,
             "duration": 2
           }
+        ],
+        "fx": [
+          {
+            "type": "chorus",
+            "mix": 0.4,
+            "rate": 0.4,
+            "depth": 0.5
+          }
         ]
       },
       {
@@ -240,6 +274,15 @@
             "start": 28,
             "duration": 4
           }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.18,
+            "time": 6,
+            "feedback": 0.35,
+            "tone": 2500
+          }
         ]
       },
       {
@@ -266,6 +309,15 @@
             "start": 96,
             "duration": 8
           }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.18,
+            "time": 6,
+            "feedback": 0.35,
+            "tone": 2500
+          }
         ]
       },
       {
@@ -291,6 +343,14 @@
             "pitch": 7,
             "start": 96,
             "duration": 4
+          }
+        ],
+        "fx": [
+          {
+            "type": "chorus",
+            "mix": 0.4,
+            "rate": 0.4,
+            "depth": 0.5
           }
         ]
       }
@@ -376,6 +436,15 @@
             "start": 0,
             "duration": 16
           }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.18,
+            "time": 6,
+            "feedback": 0.35,
+            "tone": 2500
+          }
         ]
       },
       {
@@ -386,6 +455,15 @@
             "pitch": 0,
             "start": 0,
             "duration": 32
+          }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.18,
+            "time": 6,
+            "feedback": 0.35,
+            "tone": 2500
           }
         ]
       }

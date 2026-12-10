@@ -67,6 +67,14 @@
             "start": 24,
             "duration": 8
           }
+        ],
+        "fx": [
+          {
+            "type": "chorus",
+            "mix": 0.25,
+            "rate": 0.6,
+            "depth": 0.3
+          }
         ]
       }
     ],
@@ -269,6 +277,14 @@
             "pitch": "C4",
             "start": 60,
             "duration": 4
+          }
+        ],
+        "fx": [
+          {
+            "type": "chorus",
+            "mix": 0.25,
+            "rate": 0.6,
+            "depth": 0.3
           }
         ]
       }

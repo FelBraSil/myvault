@@ -41,6 +41,14 @@
             "start": 16,
             "duration": 16
           }
+        ],
+        "fx": [
+          {
+            "type": "autopan",
+            "mix": 1,
+            "rate": 0.2,
+            "depth": 0.5
+          }
         ]
       },
       {
@@ -102,6 +110,21 @@
             "pitch": 34,
             "start": 24,
             "duration": 4
+          }
+        ],
+        "fx": [
+          {
+            "type": "chorus",
+            "mix": 0.4,
+            "rate": 0.8,
+            "depth": 0.4
+          },
+          {
+            "type": "delay",
+            "mix": 0.2,
+            "time": 3,
+            "feedback": 0.3,
+            "tone": 3000
           }
         ]
       }
@@ -522,6 +545,14 @@
             "start": 112,
             "duration": 16
           }
+        ],
+        "fx": [
+          {
+            "type": "autopan",
+            "mix": 1,
+            "rate": 0.2,
+            "depth": 0.5
+          }
         ]
       },
       {
@@ -587,6 +618,21 @@
             "pitch": 34,
             "start": 120,
             "duration": 6
+          }
+        ],
+        "fx": [
+          {
+            "type": "chorus",
+            "mix": 0.4,
+            "rate": 0.8,
+            "depth": 0.4
+          },
+          {
+            "type": "delay",
+            "mix": 0.2,
+            "time": 3,
+            "feedback": 0.3,
+            "tone": 3000
           }
         ]
       },
@@ -944,6 +990,14 @@
             "pitch": 24,
             "start": 0,
             "duration": 16
+          }
+        ],
+        "fx": [
+          {
+            "type": "autopan",
+            "mix": 1,
+            "rate": 0.2,
+            "depth": 0.5
           }
         ]
       }

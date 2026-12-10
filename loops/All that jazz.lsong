@@ -606,6 +606,15 @@
             "start": 120,
             "duration": 8
           }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.18,
+            "time": 3,
+            "feedback": 0.3,
+            "tone": 2500
+          }
         ]
       },
       {
@@ -1144,6 +1153,15 @@
             "start": 0,
             "duration": 16
           }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.18,
+            "time": 3,
+            "feedback": 0.3,
+            "tone": 2500
+          }
         ]
       },
       {
@@ -1184,5 +1202,22 @@
     "reverb": {
       "mix": 0.5
     }
-  }
+  },
+  "fx": [
+    {
+      "type": "vibrato",
+      "mix": 1,
+      "rate": 0.6,
+      "depth": 0.1
+    },
+    {
+      "type": "filter",
+      "mix": 1,
+      "mode": "lowpass",
+      "cutoff": 6000,
+      "resonance": 0.7,
+      "sweep": 0,
+      "rate": 0.1
+    }
+  ]
 }

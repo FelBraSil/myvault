@@ -32,6 +32,14 @@
             "start": 0,
             "duration": 24
           }
+        ],
+        "fx": [
+          {
+            "type": "chorus",
+            "mix": 0.35,
+            "rate": 0.5,
+            "depth": 0.5
+          }
         ]
       },
       {
@@ -465,6 +473,15 @@
             "start": 84,
             "duration": 12
           }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.2,
+            "time": 6,
+            "feedback": 0.35,
+            "tone": 3000
+          }
         ]
       },
       {
@@ -510,6 +527,14 @@
             "pitch": 14,
             "start": 84,
             "duration": 12
+          }
+        ],
+        "fx": [
+          {
+            "type": "chorus",
+            "mix": 0.35,
+            "rate": 0.5,
+            "depth": 0.5
           }
         ]
       },
@@ -802,6 +827,14 @@
             "start": 0,
             "duration": 12
           }
+        ],
+        "fx": [
+          {
+            "type": "chorus",
+            "mix": 0.35,
+            "rate": 0.5,
+            "depth": 0.5
+          }
         ]
       },
       {
@@ -812,6 +845,15 @@
             "pitch": 31,
             "start": 0,
             "duration": 12
+          }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.2,
+            "time": 6,
+            "feedback": 0.35,
+            "tone": 3000
           }
         ]
       }

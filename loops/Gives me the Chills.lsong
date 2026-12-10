@@ -16,6 +16,15 @@
             "start": 0,
             "duration": 32
           }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.3,
+            "time": 4,
+            "feedback": 0.5,
+            "tone": 2500
+          }
         ]
       },
       {
@@ -26,6 +35,20 @@
             "pitch": "D4",
             "start": 16,
             "duration": 16
+          }
+        ],
+        "fx": [
+          {
+            "type": "vibrato",
+            "mix": 1,
+            "rate": 0.7,
+            "depth": 0.3
+          },
+          {
+            "type": "chorus",
+            "mix": 0.4,
+            "rate": 0.4,
+            "depth": 0.5
           }
         ]
       }
@@ -110,6 +133,15 @@
             "start": 48,
             "duration": 16
           }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.3,
+            "time": 4,
+            "feedback": 0.5,
+            "tone": 2500
+          }
         ]
       },
       {
@@ -156,6 +188,14 @@
             "start": 60,
             "duration": 4
           }
+        ],
+        "fx": [
+          {
+            "type": "autopan",
+            "mix": 1,
+            "rate": 0.3,
+            "depth": 0.6
+          }
         ]
       },
       {
@@ -171,6 +211,20 @@
             "pitch": "A#4",
             "start": 48,
             "duration": 16
+          }
+        ],
+        "fx": [
+          {
+            "type": "vibrato",
+            "mix": 1,
+            "rate": 0.7,
+            "depth": 0.3
+          },
+          {
+            "type": "chorus",
+            "mix": 0.4,
+            "rate": 0.4,
+            "depth": 0.5
           }
         ]
       }
@@ -240,6 +294,20 @@
             "pitch": "D4",
             "start": 0,
             "duration": 32
+          }
+        ],
+        "fx": [
+          {
+            "type": "vibrato",
+            "mix": 1,
+            "rate": 0.7,
+            "depth": 0.3
+          },
+          {
+            "type": "chorus",
+            "mix": 0.4,
+            "rate": 0.4,
+            "depth": 0.5
           }
         ]
       }

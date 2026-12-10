@@ -32,6 +32,15 @@
             "start": 48,
             "duration": 16
           }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.3,
+            "time": 8,
+            "feedback": 0.5,
+            "tone": 2000
+          }
         ]
       },
       {
@@ -116,6 +125,14 @@
             "start": 192,
             "duration": 64
           }
+        ],
+        "fx": [
+          {
+            "type": "chorus",
+            "mix": 0.5,
+            "rate": 0.25,
+            "depth": 0.7
+          }
         ]
       },
       {
@@ -141,6 +158,15 @@
             "pitch": 1,
             "start": 216,
             "duration": 16
+          }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.3,
+            "time": 8,
+            "feedback": 0.5,
+            "tone": 2000
           }
         ]
       },
@@ -212,6 +238,15 @@
             "start": 0,
             "duration": 16
           }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.3,
+            "time": 8,
+            "feedback": 0.5,
+            "tone": 2000
+          }
         ]
       },
       {
@@ -246,5 +281,16 @@
       "enabled": true,
       "level": 0.25
     }
-  }
+  },
+  "fx": [
+    {
+      "type": "filter",
+      "mix": 1,
+      "mode": "lowpass",
+      "cutoff": 1500,
+      "resonance": 3,
+      "sweep": 0.5,
+      "rate": 0.06
+    }
+  ]
 }

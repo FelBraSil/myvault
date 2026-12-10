@@ -41,6 +41,14 @@
             "start": 24,
             "duration": 4
           }
+        ],
+        "fx": [
+          {
+            "type": "autopan",
+            "mix": 1,
+            "rate": 1,
+            "depth": 0.5
+          }
         ]
       },
       {
@@ -412,6 +420,14 @@
             "start": 124,
             "duration": 2
           }
+        ],
+        "fx": [
+          {
+            "type": "tremolo",
+            "mix": 1,
+            "rate": 6,
+            "depth": 0.4
+          }
         ]
       },
       {
@@ -664,6 +680,14 @@
             "start": 126,
             "duration": 2
           }
+        ],
+        "fx": [
+          {
+            "type": "autopan",
+            "mix": 1,
+            "rate": 1,
+            "depth": 0.5
+          }
         ]
       },
       {
@@ -709,6 +733,14 @@
             "pitch": "E3",
             "start": 126,
             "duration": 2
+          }
+        ],
+        "fx": [
+          {
+            "type": "vibrato",
+            "mix": 1,
+            "rate": 5.5,
+            "depth": 0.25
           }
         ]
       },
@@ -971,6 +1003,14 @@
             "start": 14,
             "duration": 2
           }
+        ],
+        "fx": [
+          {
+            "type": "autopan",
+            "mix": 1,
+            "rate": 1,
+            "depth": 0.5
+          }
         ]
       },
       {
@@ -981,6 +1021,14 @@
             "pitch": "C3",
             "start": 16,
             "duration": 12
+          }
+        ],
+        "fx": [
+          {
+            "type": "vibrato",
+            "mix": 1,
+            "rate": 5.5,
+            "depth": 0.25
           }
         ]
       },

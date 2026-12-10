@@ -21,6 +21,20 @@
             "start": 0,
             "duration": 32
           }
+        ],
+        "fx": [
+          {
+            "type": "tremolo",
+            "mix": 1,
+            "rate": 5,
+            "depth": 0.45
+          },
+          {
+            "type": "vibrato",
+            "mix": 1,
+            "rate": 0.5,
+            "depth": 0.2
+          }
         ]
       },
       {
@@ -75,6 +89,20 @@
             "start": 32,
             "duration": 32
           }
+        ],
+        "fx": [
+          {
+            "type": "tremolo",
+            "mix": 1,
+            "rate": 5,
+            "depth": 0.45
+          },
+          {
+            "type": "vibrato",
+            "mix": 1,
+            "rate": 0.5,
+            "depth": 0.2
+          }
         ]
       },
       {
@@ -117,6 +145,15 @@
             "start": 56,
             "duration": 2
           }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.3,
+            "time": 6,
+            "feedback": 0.5,
+            "tone": 2000
+          }
         ]
       },
       {
@@ -132,6 +169,14 @@
             "pitch": "F#4",
             "start": 48,
             "duration": 16
+          }
+        ],
+        "fx": [
+          {
+            "type": "phaser",
+            "mix": 0.4,
+            "rate": 0.12,
+            "depth": 0.7
           }
         ]
       }
@@ -182,6 +227,20 @@
             "start": 0,
             "duration": 32
           }
+        ],
+        "fx": [
+          {
+            "type": "tremolo",
+            "mix": 1,
+            "rate": 5,
+            "depth": 0.45
+          },
+          {
+            "type": "vibrato",
+            "mix": 1,
+            "rate": 0.5,
+            "depth": 0.2
+          }
         ]
       },
       {
@@ -203,6 +262,14 @@
             "pitch": "G3",
             "start": 0,
             "duration": 32
+          }
+        ],
+        "fx": [
+          {
+            "type": "phaser",
+            "mix": 0.4,
+            "rate": 0.12,
+            "depth": 0.7
           }
         ]
       }

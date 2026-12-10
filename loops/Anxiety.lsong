@@ -24,7 +24,7 @@
         ]
       },
       {
-        "instrument": "retro-choir",
+        "instrument": "retro-choir", "fx": [{ "type": "vibrato", "mix": 1, "rate": 4, "depth": 0.3 }],
         "volume": 0.4,
         "notes": [
           { "pitch": "C2", "start": 0, "duration": 20 },
@@ -62,7 +62,7 @@
         ]
       },
       {
-        "instrument": "sine",
+        "instrument": "sine", "fx": [{ "type": "tremolo", "mix": 1, "rate": 6, "depth": 0.5 }],
         "volume": 0.8,
         "notes": [
           { "pitch": "C1", "start": 0, "duration": 3 }, { "pitch": "D#1", "start": 5, "duration": 3 }, { "pitch": "F#1", "start": 10, "duration": 3 }, { "pitch": "A1", "start": 15, "duration": 3 },
@@ -96,7 +96,7 @@
         ]
       },
       {
-        "instrument": "retro-choir",
+        "instrument": "retro-choir", "fx": [{ "type": "vibrato", "mix": 1, "rate": 4, "depth": 0.3 }],
         "volume": 0.45,
         "notes": [
           { "pitch": "C2", "start": 0, "duration": 80 },
@@ -131,7 +131,7 @@
     "barCount": 1,
     "instrumentLines": [
       {
-        "instrument": "sine",
+        "instrument": "sine", "fx": [{ "type": "tremolo", "mix": 1, "rate": 6, "depth": 0.5 }],
         "volume": 0.8,
         "notes": [
           { "pitch": "C0", "start": 0, "duration": 20 }
@@ -150,5 +150,13 @@
         { "element": "kick", "position": 0 }
       ]
     }
-  }
+  },
+  "fx": [
+    {
+      "type": "phaser",
+      "mix": 0.25,
+      "rate": 0.15,
+      "depth": 0.6
+    }
+  ]
 }

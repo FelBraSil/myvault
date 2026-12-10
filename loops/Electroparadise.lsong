@@ -71,6 +71,14 @@
             "start": 96,
             "duration": 32
           }
+        ],
+        "fx": [
+          {
+            "type": "phaser",
+            "mix": 0.4,
+            "rate": 0.25,
+            "depth": 0.7
+          }
         ]
       },
       {
@@ -436,6 +444,15 @@
             "pitch": 36,
             "start": 127,
             "duration": 1
+          }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.28,
+            "time": 3,
+            "feedback": 0.45,
+            "tone": 4000
           }
         ]
       },
@@ -2341,6 +2358,14 @@
             "start": 224,
             "duration": 32
           }
+        ],
+        "fx": [
+          {
+            "type": "phaser",
+            "mix": 0.4,
+            "rate": 0.25,
+            "depth": 0.7
+          }
         ]
       },
       {
@@ -2386,6 +2411,15 @@
             "pitch": 0,
             "start": 224,
             "duration": 32
+          }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.28,
+            "time": 3,
+            "feedback": 0.45,
+            "tone": 4000
           }
         ]
       },
@@ -2872,6 +2906,15 @@
             "pitch": 40,
             "start": 252,
             "duration": 4
+          }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.28,
+            "time": 3,
+            "feedback": 0.45,
+            "tone": 4000
           }
         ]
       },
@@ -3971,6 +4014,14 @@
             "start": 224,
             "duration": 32
           }
+        ],
+        "fx": [
+          {
+            "type": "phaser",
+            "mix": 0.4,
+            "rate": 0.25,
+            "depth": 0.7
+          }
         ]
       },
       {
@@ -4016,6 +4067,15 @@
             "pitch": 0,
             "start": 224,
             "duration": 32
+          }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.28,
+            "time": 3,
+            "feedback": 0.45,
+            "tone": 4000
           }
         ]
       },
@@ -4502,6 +4562,15 @@
             "pitch": 40,
             "start": 252,
             "duration": 4
+          }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.28,
+            "time": 3,
+            "feedback": 0.45,
+            "tone": 4000
           }
         ]
       }
@@ -5528,6 +5597,14 @@
             "start": 0,
             "duration": 16
           }
+        ],
+        "fx": [
+          {
+            "type": "phaser",
+            "mix": 0.4,
+            "rate": 0.25,
+            "depth": 0.7
+          }
         ]
       },
       {
@@ -5538,6 +5615,15 @@
             "pitch": 38,
             "start": 0,
             "duration": 16
+          }
+        ],
+        "fx": [
+          {
+            "type": "delay",
+            "mix": 0.28,
+            "time": 3,
+            "feedback": 0.45,
+            "tone": 4000
           }
         ]
       },

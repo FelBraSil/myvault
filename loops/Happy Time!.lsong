@@ -27,6 +27,14 @@
             "start": 12,
             "duration": 4
           }
+        ],
+        "fx": [
+          {
+            "type": "autopan",
+            "mix": 1,
+            "rate": 1,
+            "depth": 0.4
+          }
         ]
       },
       {
@@ -332,6 +340,14 @@
             "start": 62,
             "duration": 2
           }
+        ],
+        "fx": [
+          {
+            "type": "autopan",
+            "mix": 1,
+            "rate": 1,
+            "depth": 0.4
+          }
         ]
       },
       {
@@ -525,6 +541,14 @@
             "start": 0,
             "duration": 16
           }
+        ],
+        "fx": [
+          {
+            "type": "autopan",
+            "mix": 1,
+            "rate": 1,
+            "depth": 0.4
+          }
         ]
       },
       {
@@ -588,5 +612,13 @@
       "decay": 0.5,
       "mix": 0.16
     }
-  }
+  },
+  "fx": [
+    {
+      "type": "bitcrusher",
+      "mix": 0.25,
+      "bits": 7,
+      "tone": 8000
+    }
+  ]
 }
