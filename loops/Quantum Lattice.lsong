@@ -1,0 +1,590 @@
+{
+  "timeSignature": 4,
+  "tempo": 88,
+  "volume": 0.76,
+  "pitchShift": 1.0,
+  "reverb": 0.48,
+  "noise": 0.02,
+  "ending": "outro",
+  "intro": {
+    "barCount": 4,
+    "instrumentLines": [
+      {
+        "instrument": "glass-pad",
+        "volume": 0.42,
+        "notes": [
+          {
+            "pitch": "E4",
+            "start": 0,
+            "duration": 32
+          },
+          {
+            "pitch": "B4",
+            "start": 0,
+            "duration": 32
+          },
+          {
+            "pitch": "F#4",
+            "start": 32,
+            "duration": 32
+          },
+          {
+            "pitch": "C#5",
+            "start": 32,
+            "duration": 32
+          }
+        ]
+      },
+      {
+        "instrument": "soft-bells",
+        "volume": 0.3,
+        "notes": [
+          {
+            "pitch": "B5",
+            "start": 4,
+            "duration": 8
+          },
+          {
+            "pitch": "F#5",
+            "start": 20,
+            "duration": 8
+          },
+          {
+            "pitch": "G5",
+            "start": 36,
+            "duration": 8
+          },
+          {
+            "pitch": "E5",
+            "start": 52,
+            "duration": 8
+          }
+        ]
+      },
+      {
+        "instrument": "kalimba",
+        "volume": 0.28,
+        "notes": [
+          {
+            "pitch": "E5",
+            "start": 32,
+            "duration": 2
+          },
+          {
+            "pitch": "B4",
+            "start": 38,
+            "duration": 2
+          },
+          {
+            "pitch": "F#5",
+            "start": 44,
+            "duration": 2
+          },
+          {
+            "pitch": "G5",
+            "start": 50,
+            "duration": 2
+          },
+          {
+            "pitch": "D5",
+            "start": 56,
+            "duration": 2
+          },
+          {
+            "pitch": "A4",
+            "start": 60,
+            "duration": 2
+          }
+        ]
+      }
+    ],
+    "drumLine": {
+      "hits": [
+        {
+          "element": "shaker",
+          "position": 36,
+          "volume": 0.18
+        },
+        {
+          "element": "shaker",
+          "position": 44,
+          "volume": 0.18
+        },
+        {
+          "element": "shaker",
+          "position": 52,
+          "volume": 0.18
+        },
+        {
+          "element": "rim",
+          "position": 60,
+          "volume": 0.2
+        }
+      ]
+    },
+    "sfxLine": {
+      "hits": []
+    }
+  },
+  "loop": {
+    "barCount": 4,
+    "instrumentLines": [
+      {
+        "instrument": "warm-pad",
+        "volume": 0.42,
+        "notes": [
+          {
+            "pitch": "E3",
+            "start": 0,
+            "duration": 16
+          },
+          {
+            "pitch": "G3",
+            "start": 0,
+            "duration": 16
+          },
+          {
+            "pitch": "B3",
+            "start": 0,
+            "duration": 16
+          },
+          {
+            "pitch": "A2",
+            "start": 16,
+            "duration": 16
+          },
+          {
+            "pitch": "C#3",
+            "start": 16,
+            "duration": 16
+          },
+          {
+            "pitch": "E3",
+            "start": 16,
+            "duration": 16
+          },
+          {
+            "pitch": "C3",
+            "start": 32,
+            "duration": 16
+          },
+          {
+            "pitch": "E3",
+            "start": 32,
+            "duration": 16
+          },
+          {
+            "pitch": "G3",
+            "start": 32,
+            "duration": 16
+          },
+          {
+            "pitch": "D3",
+            "start": 48,
+            "duration": 16
+          },
+          {
+            "pitch": "F#3",
+            "start": 48,
+            "duration": 16
+          },
+          {
+            "pitch": "A3",
+            "start": 48,
+            "duration": 16
+          }
+        ]
+      },
+      {
+        "instrument": "glass-pad",
+        "volume": 0.28,
+        "notes": [
+          {
+            "pitch": "F#4",
+            "start": 0,
+            "duration": 32
+          },
+          {
+            "pitch": "B4",
+            "start": 0,
+            "duration": 32
+          },
+          {
+            "pitch": "G4",
+            "start": 32,
+            "duration": 16
+          },
+          {
+            "pitch": "A4",
+            "start": 48,
+            "duration": 16
+          }
+        ]
+      },
+      {
+        "instrument": "sub-bass",
+        "volume": 0.65,
+        "notes": [
+          {
+            "pitch": "E2",
+            "start": 0,
+            "duration": 14
+          },
+          {
+            "pitch": "A1",
+            "start": 16,
+            "duration": 14
+          },
+          {
+            "pitch": "C2",
+            "start": 32,
+            "duration": 14
+          },
+          {
+            "pitch": "D2",
+            "start": 48,
+            "duration": 14
+          }
+        ]
+      },
+      {
+        "instrument": "arp-pluck",
+        "volume": 0.3,
+        "notes": [
+          {
+            "pitch": "E4",
+            "start": 0,
+            "duration": 2
+          },
+          {
+            "pitch": "B4",
+            "start": 4,
+            "duration": 2
+          },
+          {
+            "pitch": "F#4",
+            "start": 8,
+            "duration": 2
+          },
+          {
+            "pitch": "G4",
+            "start": 12,
+            "duration": 2
+          },
+          {
+            "pitch": "E4",
+            "start": 16,
+            "duration": 2
+          },
+          {
+            "pitch": "C#5",
+            "start": 20,
+            "duration": 2
+          },
+          {
+            "pitch": "A4",
+            "start": 24,
+            "duration": 2
+          },
+          {
+            "pitch": "E4",
+            "start": 28,
+            "duration": 2
+          },
+          {
+            "pitch": "E4",
+            "start": 32,
+            "duration": 2
+          },
+          {
+            "pitch": "B4",
+            "start": 36,
+            "duration": 2
+          },
+          {
+            "pitch": "G4",
+            "start": 40,
+            "duration": 2
+          },
+          {
+            "pitch": "D4",
+            "start": 44,
+            "duration": 2
+          },
+          {
+            "pitch": "F#4",
+            "start": 48,
+            "duration": 2
+          },
+          {
+            "pitch": "A4",
+            "start": 52,
+            "duration": 2
+          },
+          {
+            "pitch": "D5",
+            "start": 56,
+            "duration": 2
+          },
+          {
+            "pitch": "F#5",
+            "start": 60,
+            "duration": 2
+          }
+        ]
+      },
+      {
+        "instrument": "e-piano",
+        "volume": 0.45,
+        "notes": [
+          {
+            "pitch": "B4",
+            "start": 2,
+            "duration": 6
+          },
+          {
+            "pitch": "G4",
+            "start": 10,
+            "duration": 6
+          },
+          {
+            "pitch": "F#4",
+            "start": 18,
+            "duration": 6
+          },
+          {
+            "pitch": "E4",
+            "start": 26,
+            "duration": 6
+          },
+          {
+            "pitch": "G4",
+            "start": 34,
+            "duration": 6
+          },
+          {
+            "pitch": "B4",
+            "start": 42,
+            "duration": 6
+          },
+          {
+            "pitch": "A4",
+            "start": 50,
+            "duration": 12
+          }
+        ]
+      },
+      {
+        "instrument": "kalimba",
+        "volume": 0.32,
+        "notes": [
+          {
+            "pitch": "F#5",
+            "start": 6,
+            "duration": 2
+          },
+          {
+            "pitch": "B5",
+            "start": 14,
+            "duration": 2
+          },
+          {
+            "pitch": "E5",
+            "start": 22,
+            "duration": 2
+          },
+          {
+            "pitch": "C#5",
+            "start": 30,
+            "duration": 2
+          },
+          {
+            "pitch": "D5",
+            "start": 38,
+            "duration": 2
+          },
+          {
+            "pitch": "G5",
+            "start": 46,
+            "duration": 2
+          },
+          {
+            "pitch": "F#5",
+            "start": 58,
+            "duration": 2
+          }
+        ]
+      }
+    ],
+    "drumLine": {
+      "hits": [
+        {
+          "element": "kick",
+          "position": 0,
+          "volume": 0.32
+        },
+        {
+          "element": "shaker",
+          "position": 4,
+          "volume": 0.22
+        },
+        {
+          "element": "rim",
+          "position": 8,
+          "volume": 0.26
+        },
+        {
+          "element": "shaker",
+          "position": 12,
+          "volume": 0.22
+        },
+        {
+          "element": "kick",
+          "position": 16,
+          "volume": 0.32
+        },
+        {
+          "element": "shaker",
+          "position": 20,
+          "volume": 0.22
+        },
+        {
+          "element": "rim",
+          "position": 24,
+          "volume": 0.26
+        },
+        {
+          "element": "shaker",
+          "position": 28,
+          "volume": 0.22
+        },
+        {
+          "element": "kick",
+          "position": 32,
+          "volume": 0.32
+        },
+        {
+          "element": "shaker",
+          "position": 36,
+          "volume": 0.22
+        },
+        {
+          "element": "rim",
+          "position": 40,
+          "volume": 0.26
+        },
+        {
+          "element": "shaker",
+          "position": 44,
+          "volume": 0.22
+        },
+        {
+          "element": "kick",
+          "position": 48,
+          "volume": 0.32
+        },
+        {
+          "element": "shaker",
+          "position": 52,
+          "volume": 0.22
+        },
+        {
+          "element": "rim",
+          "position": 56,
+          "volume": 0.26
+        },
+        {
+          "element": "woodblock",
+          "position": 60,
+          "volume": 0.2
+        },
+        {
+          "element": "shaker",
+          "position": 62,
+          "volume": 0.18
+        }
+      ]
+    },
+    "sfxLine": {
+      "hits": []
+    }
+  },
+  "outro": {
+    "barCount": 2,
+    "instrumentLines": [
+      {
+        "instrument": "glass-pad",
+        "volume": 0.38,
+        "notes": [
+          {
+            "pitch": "E4",
+            "start": 0,
+            "duration": 32
+          },
+          {
+            "pitch": "B4",
+            "start": 0,
+            "duration": 32
+          }
+        ]
+      },
+      {
+        "instrument": "soft-bells",
+        "volume": 0.28,
+        "notes": [
+          {
+            "pitch": "G5",
+            "start": 0,
+            "duration": 8
+          },
+          {
+            "pitch": "F#5",
+            "start": 8,
+            "duration": 8
+          },
+          {
+            "pitch": "E5",
+            "start": 16,
+            "duration": 16
+          }
+        ]
+      },
+      {
+        "instrument": "sub-bass",
+        "volume": 0.42,
+        "notes": [
+          {
+            "pitch": "E2",
+            "start": 0,
+            "duration": 32
+          }
+        ]
+      }
+    ],
+    "drumLine": {
+      "hits": [
+        {
+          "element": "shaker",
+          "position": 4,
+          "volume": 0.14
+        },
+        {
+          "element": "rim",
+          "position": 8,
+          "volume": 0.18
+        },
+        {
+          "element": "shaker",
+          "position": 12,
+          "volume": 0.1
+        }
+      ]
+    },
+    "sfxLine": {
+      "hits": []
+    }
+  },
+  "instruments": [],
+  "sfx": [],
+  "soundFonts": []
+}

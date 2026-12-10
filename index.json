@@ -502,5 +502,11 @@
     "name": "Cryo Chamber",
     "type": "loop",
     "url": "loops/Cryo%20Chamber.lsong"
+  },
+  {
+    "id": "felbrasil-vault-loop-31",
+    "name": "Quantum Lattice",
+    "type": "loop",
+    "url": "loops/Quantum%20Lattice.lsong"
   }
 ]
