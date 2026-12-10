@@ -508,5 +508,11 @@
     "name": "Quantum Lattice",
     "type": "loop",
     "url": "loops/Quantum%20Lattice.lsong"
+  },
+  {
+    "id": "felbrasil-vault-loop-32",
+    "name": "Subsurface Drift",
+    "type": "loop",
+    "url": "loops/Subsurface%20Drift.lsong"
   }
 ]
