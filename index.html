@@ -138,6 +138,14 @@
                             copyBtn.textContent = 'Copy Link';
                             copyBtn.onclick = () => copyToClipboard(item.url);
                             li.appendChild(copyBtn);
+                            if (item.mloop) {
+                                const mloopBtn = document.createElement('button');
+                                mloopBtn.className = 'action-btn';
+                                mloopBtn.textContent = 'Copy .mloop Link';
+                                mloopBtn.title = 'Loop points for this track (music-loop .mloop file)';
+                                mloopBtn.onclick = () => copyToClipboard(item.mloop);
+                                li.appendChild(mloopBtn);
+                            }
                         }
 
                         ul.appendChild(li);
