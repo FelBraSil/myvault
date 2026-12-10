@@ -1,0 +1,26 @@
+{
+  "format": "mloop",
+  "version": 1,
+  "name": "Dancing In The Dark",
+  "audio": "audio/Dancing%20In%20The%20Dark.ogg",
+  "loopStart": 55.07475,
+  "loopEnd": 219.752875,
+  "ending": "fade",
+  "fadeOut": 3,
+  "fx": [
+    {
+      "type": "delay",
+      "mix": 0.15,
+      "time": 3,
+      "feedback": 0.35,
+      "tone": 4000
+    },
+    {
+      "type": "reverb",
+      "mix": 0.25,
+      "decay": 1.8,
+      "predelay": 30,
+      "tone": 7000
+    }
+  ]
+}
