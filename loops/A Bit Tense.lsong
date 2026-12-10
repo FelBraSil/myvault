@@ -12,17 +12,17 @@
         "volume": 0.8,
         "notes": [
           {
-            "pitch": "G3",
+            "pitch": 19,
             "start": 0,
             "duration": 32
           },
           {
-            "pitch": "A#3",
+            "pitch": 22,
             "start": 0,
             "duration": 32
           },
           {
-            "pitch": "D4",
+            "pitch": 26,
             "start": 0,
             "duration": 32
           }
@@ -33,17 +33,17 @@
         "volume": 0.6,
         "notes": [
           {
-            "pitch": "G2",
+            "pitch": 7,
             "start": 0,
             "duration": 32
           },
           {
-            "pitch": "D3",
+            "pitch": 14,
             "start": 0,
             "duration": 32
           },
           {
-            "pitch": "G4",
+            "pitch": 31,
             "start": 0,
             "duration": 32
           }
@@ -54,7 +54,7 @@
         "volume": 0.3,
         "notes": [
           {
-            "pitch": "G4",
+            "pitch": 31,
             "start": 0,
             "duration": 32
           }
@@ -65,12 +65,12 @@
         "volume": 0.7,
         "notes": [
           {
-            "pitch": "G2",
+            "pitch": 7,
             "start": 0,
             "duration": 8
           },
           {
-            "pitch": "G2",
+            "pitch": 7,
             "start": 16,
             "duration": 8
           }
@@ -108,6 +108,9 @@
           "position": 30
         }
       ]
+    },
+    "sfxLine": {
+      "hits": []
     }
   },
   "loop": {
@@ -118,62 +121,62 @@
         "volume": 0.85,
         "notes": [
           {
-            "pitch": "G3",
+            "pitch": 19,
             "start": 0,
             "duration": 14
           },
           {
-            "pitch": "A#3",
+            "pitch": 22,
             "start": 0,
             "duration": 14
           },
           {
-            "pitch": "D4",
+            "pitch": 26,
             "start": 0,
             "duration": 14
           },
           {
-            "pitch": "D#3",
+            "pitch": 15,
             "start": 16,
             "duration": 14
           },
           {
-            "pitch": "G3",
+            "pitch": 19,
             "start": 16,
             "duration": 14
           },
           {
-            "pitch": "A#3",
+            "pitch": 22,
             "start": 16,
             "duration": 14
           },
           {
-            "pitch": "C3",
+            "pitch": 12,
             "start": 32,
             "duration": 14
           },
           {
-            "pitch": "D#3",
+            "pitch": 15,
             "start": 32,
             "duration": 14
           },
           {
-            "pitch": "G3",
+            "pitch": 19,
             "start": 32,
             "duration": 14
           },
           {
-            "pitch": "D3",
+            "pitch": 14,
             "start": 48,
             "duration": 14
           },
           {
-            "pitch": "F#3",
+            "pitch": 18,
             "start": 48,
             "duration": 14
           },
           {
-            "pitch": "A3",
+            "pitch": 21,
             "start": 48,
             "duration": 14
           }
@@ -184,22 +187,22 @@
         "volume": 0.65,
         "notes": [
           {
-            "pitch": "G4",
+            "pitch": 31,
             "start": 0,
             "duration": 16
           },
           {
-            "pitch": "A#4",
+            "pitch": 34,
             "start": 16,
             "duration": 16
           },
           {
-            "pitch": "C5",
+            "pitch": 36,
             "start": 32,
             "duration": 16
           },
           {
-            "pitch": "A4",
+            "pitch": 33,
             "start": 48,
             "duration": 16
           }
@@ -210,82 +213,82 @@
         "volume": 0.8,
         "notes": [
           {
-            "pitch": "G1",
+            "pitch": -5,
             "start": 0,
             "duration": 4
           },
           {
-            "pitch": "G2",
+            "pitch": 7,
             "start": 0,
             "duration": 4
           },
           {
-            "pitch": "G1",
+            "pitch": -5,
             "start": 8,
             "duration": 4
           },
           {
-            "pitch": "G2",
+            "pitch": 7,
             "start": 8,
             "duration": 4
           },
           {
-            "pitch": "D#1",
+            "pitch": -9,
             "start": 16,
             "duration": 4
           },
           {
-            "pitch": "D#2",
+            "pitch": 3,
             "start": 16,
             "duration": 4
           },
           {
-            "pitch": "D#1",
+            "pitch": -9,
             "start": 24,
             "duration": 4
           },
           {
-            "pitch": "D#2",
+            "pitch": 3,
             "start": 24,
             "duration": 4
           },
           {
-            "pitch": "C1",
+            "pitch": -12,
             "start": 32,
             "duration": 4
           },
           {
-            "pitch": "C2",
+            "pitch": 0,
             "start": 32,
             "duration": 4
           },
           {
-            "pitch": "C1",
+            "pitch": -12,
             "start": 40,
             "duration": 4
           },
           {
-            "pitch": "C2",
+            "pitch": 0,
             "start": 40,
             "duration": 4
           },
           {
-            "pitch": "D1",
+            "pitch": -10,
             "start": 48,
             "duration": 4
           },
           {
-            "pitch": "D2",
+            "pitch": 2,
             "start": 48,
             "duration": 4
           },
           {
-            "pitch": "D1",
+            "pitch": -10,
             "start": 56,
             "duration": 4
           },
           {
-            "pitch": "D2",
+            "pitch": 2,
             "start": 56,
             "duration": 4
           }
@@ -296,22 +299,22 @@
         "volume": 0.35,
         "notes": [
           {
-            "pitch": "D4",
+            "pitch": 26,
             "start": 0,
             "duration": 16
           },
           {
-            "pitch": "D#4",
+            "pitch": 27,
             "start": 16,
             "duration": 16
           },
           {
-            "pitch": "D#4",
+            "pitch": 27,
             "start": 32,
             "duration": 16
           },
           {
-            "pitch": "D4",
+            "pitch": 26,
             "start": 48,
             "duration": 16
           }
@@ -322,22 +325,22 @@
         "volume": 0.65,
         "notes": [
           {
-            "pitch": "G2",
+            "pitch": 7,
             "start": 0,
             "duration": 4
           },
           {
-            "pitch": "D#2",
+            "pitch": 3,
             "start": 16,
             "duration": 4
           },
           {
-            "pitch": "C2",
+            "pitch": 0,
             "start": 32,
             "duration": 4
           },
           {
-            "pitch": "D2",
+            "pitch": 2,
             "start": 48,
             "duration": 4
           }
@@ -348,22 +351,22 @@
         "volume": 0.5,
         "notes": [
           {
-            "pitch": "C6",
+            "pitch": 48,
             "start": 0,
             "duration": 2
           },
           {
-            "pitch": "C6",
+            "pitch": 48,
             "start": 16,
             "duration": 2
           },
           {
-            "pitch": "C6",
+            "pitch": 48,
             "start": 32,
             "duration": 2
           },
           {
-            "pitch": "C6",
+            "pitch": 48,
             "start": 48,
             "duration": 2
           }
@@ -477,6 +480,9 @@
           "position": 63
         }
       ]
+    },
+    "sfxLine": {
+      "hits": []
     }
   },
   "outro": {
@@ -487,17 +493,17 @@
         "volume": 0.85,
         "notes": [
           {
-            "pitch": "G2",
+            "pitch": 7,
             "start": 0,
             "duration": 16
           },
           {
-            "pitch": "D3",
+            "pitch": 14,
             "start": 0,
             "duration": 16
           },
           {
-            "pitch": "G3",
+            "pitch": 19,
             "start": 0,
             "duration": 16
           }
@@ -508,17 +514,17 @@
         "volume": 0.6,
         "notes": [
           {
-            "pitch": "G2",
+            "pitch": 7,
             "start": 0,
             "duration": 16
           },
           {
-            "pitch": "D3",
+            "pitch": 14,
             "start": 0,
             "duration": 16
           },
           {
-            "pitch": "G4",
+            "pitch": 31,
             "start": 0,
             "duration": 16
           }
@@ -529,12 +535,12 @@
         "volume": 0.8,
         "notes": [
           {
-            "pitch": "G1",
+            "pitch": -5,
             "start": 0,
             "duration": 16
           },
           {
-            "pitch": "G2",
+            "pitch": 7,
             "start": 0,
             "duration": 16
           }
@@ -545,7 +551,7 @@
         "volume": 0.7,
         "notes": [
           {
-            "pitch": "G2",
+            "pitch": 7,
             "start": 0,
             "duration": 16
           }
@@ -563,6 +569,27 @@
           "position": 0
         }
       ]
+    },
+    "sfxLine": {
+      "hits": []
     }
-  }
+  },
+  "format": "loop-song",
+  "version": 1,
+  "name": "A Bit Tense",
+  "fx": [
+    {
+      "type": "chorus",
+      "mix": 0.5,
+      "rate": 0.6,
+      "depth": 0.6
+    },
+    {
+      "type": "delay",
+      "mix": 0.3,
+      "time": 3,
+      "feedback": 0.45,
+      "tone": 2500
+    }
+  ]
 }
