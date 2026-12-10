@@ -23,7 +23,8 @@
     "id": "felbrasil-vault-audio-4",
     "name": "Dancing In The Dark",
     "type": "audio",
-    "url": "audio/Dancing%20In%20The%20Dark.ogg"
+    "url": "audio/Dancing%20In%20The%20Dark.ogg",
+    "mloop": "mloops/Dancing%20In%20The%20Dark.mloop"
   },
   {
     "id": "felbrasil-vault-audio-5",
