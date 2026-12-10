@@ -17,7 +17,8 @@
     "id": "felbrasil-vault-audio-3",
     "name": "Dancing In Celebration",
     "type": "audio",
-    "url": "audio/Dancing%20In%20Celebration.ogg"
+    "url": "audio/Dancing%20In%20Celebration.ogg",
+    "mloop": "mloops/Dancing%20In%20Celebration.mloop"
   },
   {
     "id": "felbrasil-vault-audio-4",

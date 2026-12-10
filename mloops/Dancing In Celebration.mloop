@@ -1,0 +1,17 @@
+{
+  "format": "mloop",
+  "version": 1,
+  "name": "Dancing In Celebration",
+  "audio": "audio/Dancing%20In%20Celebration.ogg",
+  "loopStart": 44.227063,
+  "loopEnd": 274.930688,
+  "fx": [
+    {
+      "type": "reverb",
+      "mix": 0.3,
+      "decay": 2,
+      "predelay": 20,
+      "tone": 6000
+    }
+  ]
+}
