@@ -496,5 +496,11 @@
     "name": "Life Pulse",
     "type": "loop",
     "url": "loops/Life%20Pulse.lsong"
+  },
+  {
+    "id": "felbrasil-vault-loop-30",
+    "name": "Cryo Chamber",
+    "type": "loop",
+    "url": "loops/Cryo%20Chamber.lsong"
   }
 ]
