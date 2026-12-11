@@ -502,6 +502,12 @@
     "url": "audio/Failed.ogg"
   },
   {
+    "id": "felbrasil-vault-audio-56",
+    "name": "Dancing In The Fury",
+    "type": "audio",
+    "url": "audio/Dancing%20In%20The%20Fury.ogg"
+  },
+  {
     "id": "felbrasil-vault-loop-29",
     "name": "Life Pulse",
     "type": "loop",
