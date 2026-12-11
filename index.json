@@ -505,7 +505,8 @@
     "id": "felbrasil-vault-audio-56",
     "name": "Dancing In The Fury",
     "type": "audio",
-    "url": "audio/Dancing%20In%20The%20Fury.ogg"
+    "url": "audio/Dancing%20In%20The%20Fury.ogg",
+    "mloop": "mloops/Dancing%20In%20The%20Fury.mloop"
   },
   {
     "id": "felbrasil-vault-loop-29",
