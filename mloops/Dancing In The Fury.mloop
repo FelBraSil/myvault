@@ -1,0 +1,23 @@
+{
+  "format": "mloop",
+  "version": 1,
+  "name": "Dancing In The Fury",
+  "audio": "audio/Dancing%20In%20The%20Fury.ogg",
+  "loopStart": 14.200083,
+  "loopEnd": 157.372271,
+  "fx": [
+    {
+      "type": "reverb",
+      "mix": 0.35,
+      "decay": 3.5,
+      "predelay": 40,
+      "tone": 5000
+    },
+    {
+      "type": "chorus",
+      "mix": 0.19,
+      "rate": 0.8,
+      "depth": 0.5
+    }
+  ]
+}
