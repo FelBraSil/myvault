@@ -28,6 +28,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Check the instruments and sound effects (CC0, authors, files)
+        run: node tools/check-sounds.mjs
       - name: Build the site folder
         run: |
           mkdir _site

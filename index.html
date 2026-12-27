@@ -8,12 +8,13 @@
         body { font-family: sans-serif; padding: 2rem; background: #121212; color: #fff; }
         h1 { color: #bb86fc; }
         .tabs { display: flex; gap: 1rem; margin-bottom: 1rem; border-bottom: 2px solid #333; padding-bottom: 0.5rem; }
-        .tab { background: none; color: #aaa; border: none; font-size: 1.2rem; cursor: pointer; padding: 0.5rem 1rem; text-transform: capitalize; border-radius: 4px 4px 0 0; }
+        .tab { background: none; color: #aaa; border: none; font-size: 1.2rem; cursor: pointer; padding: 0.5rem 1rem; border-radius: 4px 4px 0 0; }
         .tab.active { color: #bb86fc; border-bottom: 2px solid #bb86fc; margin-bottom: -0.6rem; }
         .tab:hover { color: #fff; }
         .tab-content { display: none; }
         .tab-content.active { display: block; }
         ul { list-style: none; padding: 0; }
+        [hidden] { display: none !important; }
         li { margin: 1rem 0; background: #1e1e1e; padding: 1rem; border-radius: 8px; display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
         a { color: #03dac6; text-decoration: none; font-size: 1.1rem; flex: 1; min-width: 200px; }
         a:hover { text-decoration: underline; }
@@ -22,6 +23,23 @@
         audio, img, video { outline: none; max-width: 100%; max-height: 200px; }
         audio { height: 36px; width: 100%; }
         .media-container { flex: 2; min-width: 250px; display: flex; align-items: center; justify-content: flex-start; }
+        .tabs { flex-wrap: wrap; }
+        h2 { font-size: 1.1rem; color: #bb86fc; margin: 1.6rem 0 0.6rem; }
+        input[type=search] { background: #1e1e1e; color: #fff; border: 1px solid #333; border-radius: 4px; padding: 0.6rem 0.8rem; font: inherit; width: 100%; max-width: 320px; box-sizing: border-box; }
+        ul.sounds { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 0.6rem; }
+        ul.sounds li { margin: 0; padding: 0.6rem 0.8rem; gap: 0.5rem 0.7rem; }
+        ul.instruments { grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); }
+        ul.instruments li { padding: 1rem; align-content: flex-start; }
+        .sound-name { flex: 1; min-width: 120px; }
+        .sound-name small, .details { color: #aaa; font-size: 0.85rem; }
+        .sound-name small { display: block; }
+        .sound-name a, .details a { font-size: inherit; min-width: 0; }
+        .notes, .details { flex-basis: 100%; }
+        .notes { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+        .small-btn { background: #2b2b2b; color: #fff; border: 1px solid #444; border-radius: 4px; padding: 0.35rem 0.7rem; cursor: pointer; font: inherit; font-size: 0.9rem; }
+        .small-btn:hover { border-color: #bb86fc; }
+        .small-btn.playing { background: #03dac6; color: #000; border-color: transparent; }
+        button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid #03dac6; outline-offset: 2px; }
     </style>
 </head>
 <body>
@@ -39,7 +57,7 @@
         const baseUrl = "https://felbrasil.github.io/myvault/";
 
         function copyToClipboard(url) {
-            const fullUrl = url.startsWith('http') ? url : baseUrl + url;
+            const fullUrl = url.split('\n').map(u => u.startsWith('http') ? u : baseUrl + u).join('\n');
             navigator.clipboard.writeText(fullUrl).then(() => {
                 alert('Copied to clipboard!');
             }).catch(err => {
@@ -69,6 +87,75 @@
             });
         }
 
+        const TAB_NAMES = { audio: 'Music', loop: 'Loops', instrument: 'Instruments', sfx: 'Sound effects' };
+        const CATEGORY_NAMES = { wood: 'Wood', metal: 'Metal', tools: 'Tools', doors: 'Doors, locks and keys', bells: 'Bells', other: 'Other, still without a name' };
+        const el = (tag, props = {}, ...children) => { const n = Object.assign(document.createElement(tag), props); n.append(...children); return n; };
+
+        // One player for all the short sounds: pressing another one stops the first.
+        const player = new Audio();
+        let playingBtn = null;
+        const quiet = () => { if (playingBtn) { playingBtn.classList.remove('playing'); playingBtn.setAttribute('aria-pressed', 'false'); } playingBtn = null; };
+        player.onended = quiet;
+        function playButton(label, url, title) {
+            const btn = el('button', { className: 'small-btn', textContent: label, title });
+            btn.setAttribute('aria-label', title);
+            btn.setAttribute('aria-pressed', 'false');
+            btn.onclick = () => {
+                const same = playingBtn === btn;
+                player.pause();
+                quiet();
+                if (same) return;
+                playingBtn = btn;
+                btn.classList.add('playing');
+                btn.setAttribute('aria-pressed', 'true');
+                player.src = url;
+                player.play().catch(err => { if (err.name !== 'AbortError') { quiet(); alert('Could not play this sound.'); } });
+            };
+            return btn;
+        }
+        const noteName = midi => ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'][midi % 12] + (Math.floor(midi / 12) - 1);
+        const copyButton = (...urls) => el('button', { className: 'small-btn', textContent: urls.length > 1 ? 'Copy links' : 'Copy link', onclick: () => copyToClipboard(urls.join('\n')) });
+        const authorLine = item => {
+            const line = el('span', {}, `By ${item.author}, `);
+            line.append(item.source ? el('a', { href: item.source, target: '_blank', rel: 'noopener', textContent: 'CC0' }) : 'CC0');
+            return line;
+        };
+
+        function instrumentItem(item) {
+            const li = el('li', {}, playButton('▶', item.preview, `Play ${item.name}`), el('div', { className: 'sound-name', textContent: item.name }));
+            const notes = Object.entries(item.notes || {});
+            if (notes.length > 1) li.append(el('div', { className: 'notes' }, ...notes.map(([midi, url]) => playButton(noteName(Number(midi)), url, `Play the ${noteName(Number(midi))} of ${item.name}`))));
+            const kind = item.format === 'soundfont' ? 'SoundFont (.sf3)' : notes.length > 1 ? `${notes.length} recordings` : '1 recording';
+            li.append(el('div', { className: 'details' }, `${kind}. `, authorLine(item)));
+            if (item.format === 'soundfont' || notes.length === 1) li.append(el('a', { className: 'small-btn', style: 'flex: none; min-width: 0; font-size: 0.9rem', href: item.url, download: '', textContent: 'Download' }), copyButton(item.url));
+            else li.append(copyButton(...notes.map(([, url]) => url)));
+            return li;
+        }
+
+        function sfxItem(item) {
+            const name = el('div', { className: 'sound-name' }, el('a', { href: item.url, target: '_blank', textContent: item.name }), el('small', {}, `${item.seconds} s. `, authorLine(item)));
+            return el('li', {}, playButton('▶', item.url, `Play ${item.name}`), name, copyButton(item.url));
+        }
+
+        function soundsContent(type, items) {
+            if (type === 'instrument') return [el('ul', { className: 'sounds instruments' }, ...items.map(instrumentItem))];
+            const none = el('p', { textContent: 'Nothing found.', hidden: true });
+            const groups = [...new Set(items.map(i => i.category))].map(category => {
+                const own = items.filter(i => i.category === category);
+                return el('section', {}, el('h2', { textContent: `${CATEGORY_NAMES[category] || category} (${own.length})` }), el('ul', { className: 'sounds' }, ...own.map(sfxItem)));
+            });
+            const search = el('input', { type: 'search', placeholder: 'Search sound effects', ariaLabel: 'Search sound effects', oninput: () => {
+                const words = search.value.toLowerCase().split(/\s+/).filter(Boolean);
+                groups.forEach(g => {
+                    const title = g.querySelector('h2').textContent.toLowerCase();
+                    g.querySelectorAll('li').forEach(li => { const text = title + ' ' + li.textContent.toLowerCase(); li.hidden = !words.every(w => text.includes(w)); });
+                    g.hidden = ![...g.querySelectorAll('li')].some(li => !li.hidden);
+                });
+                none.hidden = groups.some(g => !g.hidden);
+            } });
+            return [search, ...groups, none];
+        }
+
         async function loadVault() {
             try {
                 const response = await fetch('index.json');
@@ -89,8 +176,8 @@
                     // Create tab
                     const tabBtn = document.createElement('button');
                     tabBtn.className = 'tab' + (first ? ' active' : '');
-                    tabBtn.dataset.type = type + 's';
-                    tabBtn.textContent = type + 's';
+                    tabBtn.dataset.type = type;
+                    tabBtn.textContent = TAB_NAMES[type] || type;
                     tabBtn.onclick = () => switchTab(type);
                     tabsContainer.appendChild(tabBtn);
 
@@ -98,6 +185,13 @@
                     const contentDiv = document.createElement('div');
                     contentDiv.className = 'tab-content' + (first ? ' active' : '');
                     contentDiv.id = 'content-' + type;
+
+                    if (type === 'instrument' || type === 'sfx') {
+                        contentDiv.append(...soundsContent(type, typeItems));
+                        vaultContent.appendChild(contentDiv);
+                        first = false;
+                        continue;
+                    }
 
                     const ul = document.createElement('ul');
                     typeItems.forEach(item => {
