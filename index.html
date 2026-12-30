@@ -88,7 +88,7 @@
         }
 
         const TAB_NAMES = { audio: 'Music', loop: 'Loops', instrument: 'Instruments', sfx: 'Sound effects' };
-        const CATEGORY_NAMES = { wood: 'Wood', metal: 'Metal', tools: 'Tools', doors: 'Doors, locks and keys', bells: 'Bells', other: 'Other, still without a name' };
+        const CATEGORY_NAMES = { wood: 'Wood', metal: 'Metal', tools: 'Tools', doors: 'Doors, locks and keys', bells: 'Bells', other: 'Other, still without a name', alarms: 'Alarms' };
         const el = (tag, props = {}, ...children) => { const n = Object.assign(document.createElement(tag), props); n.append(...children); return n; };
 
         // One player for all the short sounds: pressing another one stops the first.
